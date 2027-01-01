@@ -20,29 +20,6 @@
 <tr>
 <td colspan="2" valign="top">
 
-### PICASSO
-
-**앱 서비스 준비 중** · 2026.07 – 진행 중<br>
-`Python` `PostgreSQL` `GitHub Actions` `AWS RDS`
-
-AI-DreDaline 연구 프로토타입을 앱 서비스로 발전시키는 GPS 아트 러닝 앱<br>
-PM, 데이터 수집과 적재, RDS 운영 담당
-
-- GitHub Actions 스케줄로 OSM 지도는 매월, 편의점 위치는 매주 자동 적재
-- 전체를 다시 쓰던 OSM 적재를 변경분만 동기화하는 방식으로 전환
-- 편의점 수집에서 누락된 구역을 찾아, 더 작게 나눠 다시 수집하도록 개선
-
-**OSM 적재 131분 후 실패 → 약 19분에 완료**<br>
-샌드박스 DB에서 측정한 적재 시간
-
-**편의점 수집 1,138건 → 52,679건**<br>
-수집 누락을 고치기 전과 후의 결과
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### MOA
 
 **2025 카카오트랙** · 4인 팀 · 2026.01 – 2026.02<br>
@@ -59,6 +36,8 @@ PM, 백엔드 · 스크랩 추천과 AI 요약 API, CI/CD 담당
 [저장소 →](https://github.com/Synergy-kakaotrack/moa-be)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### AI-DreDaline
@@ -66,7 +45,7 @@ PM, 백엔드 · 스크랩 추천과 AI 요약 API, CI/CD 담당
 **🏆 한국사물인터넷학회 우수상** · 2025.11 – 2025.12<br>
 `Java 21` `Spring Boot` `PostgreSQL` `PostGIS` `Flask`
 
-원하는 도형을 실제 도로 위의 러닝 경로로 만들어 주는 서비스<br>
+원하는 도형을 실제 도로 위의 러닝 경로로 바꾸는 방식을 실험한 연구 프로토타입<br>
 PM, 백엔드 · 경로와 음성 안내 API 담당, 경로 생성 알고리즘 설계 참여
 
 - 알고리즘 서버(Flask)와 Spring Boot 백엔드 연동
@@ -76,38 +55,44 @@ PM, 백엔드 · 경로와 음성 안내 API 담당, 경로 생성 알고리즘 
 [저장소 →](https://github.com/AI-DreDaline/AI-DreDaline_BE)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### MOYA
+### PICASSO
 
-**🏆 호남IS 해커톤 장려상** · 2025.08<br>
-`Java` `Spring Boot` `Flyway` `AWS RDS`
+**AI-DreDaline 후속 앱** · 2026.07 – 진행 중<br>
+`Python` `PostgreSQL` `GitHub Actions` `AWS RDS`
 
-내 주변 관광지를 찾고 오디오로 미리 들어보는 관광 서비스<br>
-백엔드 · 주변 관광지 조회 API 담당
+AI-DreDaline에서 실험한 경로 생성을 앱으로 옮긴 GPS 아트 러닝 앱<br>
+PM, 데이터 수집과 적재, RDS 운영 담당
 
-- 사용자 위치에서 반경 안의 관광지를 거리순으로 조회
-- 관광지 목록에 1분 오디오 미리듣기 제공
+- GitHub Actions 스케줄로 OSM 지도는 매월, 편의점 위치는 매주 자동 적재
+- 전체를 다시 쓰던 OSM 적재를 변경분만 동기화하는 방식으로 전환
+- 편의점 수집에서 누락된 구역을 찾아, 더 작게 나눠 다시 수집하도록 개선
 
-[저장소 →](https://github.com/wang-bang-gang/moya-BE)
+**OSM 적재 131분 후 실패 → 약 19분에 완료**<br>
+샌드박스 DB에서 측정한 적재 시간
+
+**편의점 수집 1,138건 → 52,679건**<br>
+수집 누락을 고치기 전과 후의 결과
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-### Rhymix
+### Thinkeep
 
-**🏆 IN-Jeju Challenge 장려상** · 3인 팀 · 2025.04 – 2025.08<br>
-`Java 17` `Spring Boot` `Spring Security` `MongoDB` `Thymeleaf`
+**구잇톤 해커톤** · 백엔드 2인 · 2025.06 – 2025.07<br>
+`Java` `Spring Boot` `JPA` `MySQL` `OpenAI API`
 
-기분과 날씨에 맞는 음악으로 하루를 기록하는 블로깅 플랫폼<br>
-회원가입, 오늘의 추천곡, 플레이리스트 담당
+지난 일기로 회상 퀴즈를 만들어 기억을 오래 남기도록 돕는 서비스<br>
+백엔드 · 퀴즈, 뱃지, 연속 작성일 도메인과 GPT 연동 담당
 
-- Spotify API로 곡을 검색해 오늘의 추천곡으로 기록
-- 월별, 기분별, 날씨별 플레이리스트 생성
+- GPT 응답에서 JSON만 추출하고, 정답이 보기에 없으면 추가해 풀 수 없는 퀴즈 방지
+- 최근 3일 일기에서 이미 출제한 질문을 제외하고 하루 최대 2개의 퀴즈 생성
+- 하루 2회 건너뛰기 제한과 재시도 순서를 서버에서 관리
 
-[저장소 →](https://github.com/str-leshs/rhymix)
+[저장소 →](https://github.com/moonjun1/thinkeep_BE)
 
 </td>
 </tr>
