@@ -100,9 +100,9 @@ PM, 데이터 수집과 적재, RDS 운영 담당
 
 ## Experience
 
-- **AI Agent Challenge** @ Naver CONNECT × 서울대학교 `Jul 2026 – Present`
+- **AI Agent Challenge** @ Naver CONNECT × 서울대학교 `Jul 2026`
   - AI 에이전트로 프로젝트를 끌고 가는 방식을 여러 가지로 시도하고, 각자 알게 된 것을 공유하는 프로그램
-- **백엔드 운영진** @ 멋쟁이사자처럼 대학 JNU 14기 `Feb 2026 – Present`
+- **백엔드 운영진** @ 멋쟁이사자처럼 대학 JNU 14기 `Feb 2026 – Dec 2026`
   - 백엔드 파트 커리큘럼을 설계하고 Java와 Spring Boot 세션을 8회 진행
 - **현장실습** @ 2025 카카오트랙 `Jan 2026 – Feb 2026`
   - 카카오 제주 본사에서 한 달간 현업 멘토링을 받으며 MOA를 개발하고 성과 공유회에서 발표
