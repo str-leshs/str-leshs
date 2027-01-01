@@ -19,7 +19,7 @@
     </g>
     <circle cx="1096" cy="86" r="14" fill="#ffffff"/>
     <g font-size="20" fill="#ffffff" text-anchor="middle">
-      <text x="660" y="254">Design</text>
+      <text x="660" y="254">Idea</text>
       <text x="820" y="190">Build</text>
       <text x="960" y="126">Deploy</text>
       <text x="1096" y="126">Document</text>
