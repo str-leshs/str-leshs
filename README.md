@@ -18,22 +18,36 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### MOA
 
-**2025 카카오트랙** · 4인 팀 · 2026.01 – 2026.02<br>
-`Java 21` `Spring Boot` `JPA` `PostgreSQL` `Gemini` `Docker` `AWS EC2`
+**2025 카카오트랙** · 2026.01 – 2026.02<br>
+`Java` `Spring Boot` `PostgreSQL` `Docker` `AWS EC2`
 
-흩어지는 AI 작업 기록을 프로젝트별로 모으고 요약하는 서비스<br>
-PM, 백엔드 · 스크랩 추천과 AI 요약 API, CI/CD 담당
+AI 작업 기록을 프로젝트별로 모으고 요약하는 서비스<br>
+PM, 백엔드 · AI 추천과 요약 API, CI/CD 담당
 
-- LLM 호출이 실패하면 규칙 기반 추천으로 대체
-- 같은 요약의 중복 갱신 요청을 409로 차단
-- 요약 하나가 실패하면 나머지까지 멈추던 스케줄러 오류 개선
+- LLM 호출이 실패하면 규칙 기반 추천으로 대체하고, 같은 요약의 중복 요청은 차단
 - GitHub Actions로 빌드부터 EC2 배포까지 자동화
 
 [저장소 →](https://github.com/Synergy-kakaotrack/moa-be)
+
+</td>
+<td width="50%" valign="top">
+
+### Thinkeep
+
+**구잇톤 해커톤** · 2025.06 – 2025.07<br>
+`Java` `Spring Boot` `JPA` `MySQL` `OpenAI API`
+
+지난 일기로 회상 퀴즈를 만들어 주는 서비스<br>
+백엔드 · 퀴즈와 뱃지 기능, GPT 연동 담당
+
+- GPT 응답을 검사하고 보정해 풀 수 없는 퀴즈 방지
+- 건너뛰기 제한과 재시도 순서를 서버에서 관리
+
+[저장소 →](https://github.com/moonjun1/thinkeep_BE)
 
 </td>
 </tr>
@@ -43,13 +57,12 @@ PM, 백엔드 · 스크랩 추천과 AI 요약 API, CI/CD 담당
 ### AI-DreDaline
 
 **🏆 한국사물인터넷학회 우수상** · 2025.11 – 2025.12<br>
-`Java 21` `Spring Boot` `PostgreSQL` `PostGIS` `Flask`
+`Java` `Spring Boot` `PostGIS` `Flask`
 
-원하는 도형을 실제 도로 위의 러닝 경로로 바꾸는 방식을 실험한 연구 프로토타입<br>
-PM, 백엔드 · 경로와 음성 안내 API 담당, 경로 생성 알고리즘 설계 참여
+도형을 실제 도로 위 러닝 경로로 바꾸는 실험<br>
+PM, 백엔드 · 경로 API 담당, 알고리즘 설계 참여
 
-- 알고리즘 서버(Flask)와 Spring Boot 백엔드 연동
-- 생성한 경로의 저장, 조회, 삭제 API 구현
+- 경로 생성 서버(Flask)와 Spring Boot 백엔드 연동
 - 경로의 안내 지점별로 음성 파일 연결
 
 [저장소 →](https://github.com/AI-DreDaline/AI-DreDaline_BE)
@@ -59,40 +72,14 @@ PM, 백엔드 · 경로와 음성 안내 API 담당, 경로 생성 알고리즘 
 
 ### PICASSO
 
-**AI-DreDaline 후속 앱** · 2026.07 시작 · 1차 빌드 후 TestFlight 업로드<br>
+**AI-DreDaline 후속 앱** · 2026.07 시작<br>
 `Python` `PostgreSQL` `GitHub Actions` `AWS RDS`
 
-AI-DreDaline의 아이디어를 앱으로 옮겨 본 GPS 아트 러닝 프로젝트<br>
+실험을 앱으로 옮겨 TestFlight에 올린 1차 빌드<br>
 PM, 데이터 수집과 적재, RDS 운영 담당
 
-- GitHub Actions 스케줄로 OSM 지도는 매월, 편의점 위치는 매주 적재하도록 자동화
-- 전체를 다시 쓰던 OSM 적재를 변경분만 동기화하는 방식으로 전환
-- 편의점 수집에서 누락된 구역을 찾아, 더 작게 나눠 다시 수집하도록 개선
-
-**OSM 적재 131분 후 실패 → 약 19분에 완료**<br>
-샌드박스 DB에서 측정한 적재 시간
-
-**편의점 수집 1,138건 → 52,679건**<br>
-수집 누락을 고치기 전과 후의 결과
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### Thinkeep
-
-**구잇톤 해커톤** · 백엔드 2인 · 2025.06 – 2025.07<br>
-`Java` `Spring Boot` `JPA` `MySQL` `OpenAI API`
-
-지난 일기로 회상 퀴즈를 만들어 기억을 오래 남기도록 돕는 서비스<br>
-백엔드 · 퀴즈, 뱃지, 연속 작성일 도메인과 GPT 연동 담당
-
-- GPT 응답에서 JSON만 추출하고, 정답이 보기에 없으면 추가해 풀 수 없는 퀴즈 방지
-- 최근 3일 일기에서 이미 출제한 질문을 제외하고 하루 최대 2개의 퀴즈 생성
-- 하루 2회 건너뛰기 제한과 재시도 순서를 서버에서 관리
-
-[저장소 →](https://github.com/moonjun1/thinkeep_BE)
+- OSM 적재를 변경분만 동기화하도록 바꿔, 131분 후 실패하던 작업을 샌드박스에서 약 19분에 완료
+- 편의점 수집 누락을 찾아 1,138건에서 52,679건으로 보완
 
 </td>
 </tr>
