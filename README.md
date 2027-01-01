@@ -59,13 +59,13 @@ PM, 백엔드 · 경로와 음성 안내 API 담당, 경로 생성 알고리즘 
 
 ### PICASSO
 
-**AI-DreDaline 후속 앱** · 2026.07 – 진행 중<br>
+**AI-DreDaline 후속 앱** · 2026.07 시작 · 1차 빌드 후 TestFlight 업로드<br>
 `Python` `PostgreSQL` `GitHub Actions` `AWS RDS`
 
-AI-DreDaline에서 실험한 경로 생성을 앱으로 옮긴 GPS 아트 러닝 앱<br>
+AI-DreDaline의 아이디어를 앱으로 옮겨 본 GPS 아트 러닝 프로젝트<br>
 PM, 데이터 수집과 적재, RDS 운영 담당
 
-- GitHub Actions 스케줄로 OSM 지도는 매월, 편의점 위치는 매주 자동 적재
+- GitHub Actions 스케줄로 OSM 지도는 매월, 편의점 위치는 매주 적재하도록 자동화
 - 전체를 다시 쓰던 OSM 적재를 변경분만 동기화하는 방식으로 전환
 - 편의점 수집에서 누락된 구역을 찾아, 더 작게 나눠 다시 수집하도록 개선
 
