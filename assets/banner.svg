@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Eunseo Lee, Backend Developer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16245c"/>
+      <stop offset="1" stop-color="#3559cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="72" y="146" font-size="68" font-weight="700" fill="#ffffff">Eunseo Lee</text>
+    <text x="75" y="194" font-size="28" fill="#dbe4ff">Backend Developer</text>
+    <text x="75" y="232" font-size="20" fill="#b4c5fb">Spring Boot · PostgreSQL · AWS</text>
+    <path d="M660 214 H744 Q764 214 764 194 V170 Q764 150 784 150 H874 Q894 150 894 130 V106 Q894 86 914 86 H1090" fill="none" stroke="#a9bdff" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#16245c" stroke="#ffffff" stroke-width="4">
+      <circle cx="660" cy="214" r="11"/>
+      <circle cx="820" cy="150" r="11"/>
+      <circle cx="960" cy="86" r="11"/>
+    </g>
+    <circle cx="1096" cy="86" r="14" fill="#ffffff"/>
+    <g font-size="20" fill="#ffffff" text-anchor="middle">
+      <text x="660" y="254">Design</text>
+      <text x="820" y="190">Build</text>
+      <text x="960" y="126">Deploy</text>
+      <text x="1096" y="126">Document</text>
+    </g>
+  </g>
+</svg>
