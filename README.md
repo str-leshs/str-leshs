@@ -8,11 +8,11 @@
   <a href="https://www.linkedin.com/in/eunseo-lee-7b5360407/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
 </p>
 
-**LLM 연동 API 설계부터 AWS 배포 자동화까지 경험한 신입 백엔드 개발자 이은서입니다.**
+**아이디어를 기능으로 풀고, 배포와 문서까지 챙기는 백엔드 개발자 이은서입니다.**
 
-막힌 문제를 들고 다니며, 풀지 못한 것에서 다음에 배울 것을 찾습니다.<br>
-131분 만에 실패하던 OSM 데이터 적재를 변경분만 동기화하는 방식으로 바꿔 약 19분에 끝냈습니다.<br>
-결정한 이유와 변경 사항을 문서로 남겨, 팀원이 같은 맥락에서 이어서 작업할 수 있게 합니다.
+기능을 만들 때 요청이 반복되거나 실패했을 때 남는 상태까지 살핍니다.<br>
+서로 다르게 이해한 부분을 문서로 맞추고, 결정한 이유를 기록합니다.<br>
+낯선 기술은 구현 이유를 묻고 직접 실행하며 익힙니다.
 
 ## Projects
 
